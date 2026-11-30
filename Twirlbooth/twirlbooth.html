@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="twirlbooth.css">
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css'>
+    <script type="text/javascript" src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    </script>
+    <title>Twirl Booth</title>
+
+    <link rel="icon" href="logo_bar.jpeg" type="image/icon type">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><img src="Twirl.png" alt="TWIRL BOOTH"></div>
+        <a class="toggle-button">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </a>
+        <div class="navbar-links">
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+                <img class="Profile" src="profile.jpeg">
+            </ul>
+        </div>
+    </nav>
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="column-left">
+                <h1 class="booth">360' BOOTH</h1>
+                <p class="text">This booth is easy to use and our friendly attendants will guide your guests every step of the way.
+                    This 360 'Booth can be rented.</p>
+                <button class="rent-button">
+                    Book Now
+                </button>
+                <form id="rent-form"
+                    action="https://script.google.com/macros/s/AKfycbx737JOGjGyY-Aplkt_F_Q8cm_W-WpKsxeaHWygO_wFYrVQWsWhLrTJyavNvNHuws-dtg/exec"
+                    method="POST">
+
+                    <label for="name">Name:</label>
+                    <input type="text" name="Name" id="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="Email" id="email_id" required>
+
+                    <label for="phone">Contact Number:</label>
+                    <input type="tel" name="Contact" id="phone" required>
+
+                    <label for="location">Venue:</label>
+                    <input type="text" name="Venue" id="location" required>
+
+                    <label for="date">Date of event:</label>
+                    <input type="date" name="Date of event" id="date" required>
+
+                    <label for="time">Time of event:</label>
+                    <input type="time" name="Time of event" id="time" required>
+
+                    <button type="submit">Submit</button>
+                </form>
+                <div class="modal-overlay"></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="arrow-container">
+        <i class="fas fa-chevron-down"></i>
+    </div>
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <main>
+        <section id="about" class="about-section">
+            <div class="gradient">
+                <span class="color-1"></span>
+                <span class="color-2"></span>
+                <span class="color-3"></span>
+                <span class="color-4"></span>
+                <span class="color-5"></span>
+            </div>
+            <div class="about-content">
+                <img src="360 Booth.png" alt="360 Booth">
+                <div class="about-text">
+                    <h2 class="quest">How does a 360 Photo Booth Work?</h2>
+                    <p class="ans">The 360° Photo Booth is an experience designed to capture 360° high-resolution videos.</p>
+                    <p class="ans">While rotating, it uses programmatic movements to capture videos of up to 120 frames per second.
+                    </p>
+                    <p class="ans">Event guests step on a platform where a high-end camera attached to a revolving mechanical arm
+                        rotates at high speeds 360 degrees around your guests.</p>
+                    <p class="ans">360 Photo Booth produces the most dynamic, stunning 360 photo booth images and videos.</p>
+                </div>
+            </div>
+        </section>
+        <section id="services" class="services-section">
+            <div class="gradient">
+                <span class="color-1"></span>
+                <span class="color-2"></span>
+                <span class="color-3"></span>
+            </div>
+            <div class="service-box">
+                <img class="service" src="service1.jpeg" alt="Services">
+                <img class="service" src="service1(2).jpeg" alt="Services">
+                <img class="service" src="service1(3).jpeg" alt="Services">
+                <h3>Let's take your party to the next level</h3>
+                <p class="site">° On-site technical attendants ° On site sharing station</p>
+            </div>
+            <div class="service-box">
+                <img class="props" src="props(1).jpeg" alt="Props">
+                <img class="props" src="props(2).jpeg" alt="Props">
+                <img class="props" src="props(3).jpeg" alt="Props">
+                <h4>Let's take your party to the next level</h3>
+                <p class="fun_props">° Fun Props</p>
+            </div>
+            <div class="service-box">
+                <img class="layout" src="layout(1).jpeg" alt="Layout">
+                <img class="layout" src="layout(2).jpeg" alt="Layout">
+                <img class="layout" src="layout(3).jpeg" alt="Layout">
+                <h5>Let's take your party to the next level</h3>
+                <p class="custom_layout">° Customize layout ° Elegant booth set-up</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <section id="contact" class="contact-section">
+            <h2>Connect with us</h2>
+            <div class="social-links">
+                <a href="https://www.facebook.com/twirlprojectpampanga"><i class="fab fa-facebook"></i> Twirl Project 360 booth</a>
+                <a href="https://www.instagram.com/twirlproject360?fbclid=IwZXh0bgNhZW0CMTAAAR2cE1EDVbaLTAcO-KcfgNgLwoAaTmEEDvgcNz4d1AmxMbMGjS_vMG-ggv8_aem_xJGzdVzvc9Y42wwwkkksFA"><i class="fab fa-instagram"></i> twirlproject360</a>
+                <a href="mailto:twirlproject360@gmail.com"><i class="fa fa-envelope"></i> twirlproject360@gmail.com</a>
+                <a href="tel:+639555810847"><i class="fas fa-phone"></i> 09555810847</a>
+            </div>
+            
+        </section>
+    </footer>
+    <script>
+        const toggleButton = document.getElementsByClassName('toggle-button')[0]
+        const navbarLinks = document.getElementsByClassName('navbar-links')[0]
+
+        toggleButton.addEventListener('click', () => {
+            navbarLinks.classList.toggle('active')
+        })
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const rentButton = document.querySelector('.rent-button');
+            const rentForm = document.getElementById('rent-form');
+            const modalOverlay = document.querySelector('.modal-overlay');
+
+            rentButton.addEventListener('click', () => {
+                rentForm.style.display = 'block';
+                modalOverlay.style.display = 'block';
+            });
+
+            modalOverlay.addEventListener('click', () => {
+                rentForm.style.display = 'none';
+                modalOverlay.style.display = 'none';
+            });
+
+            document.addEventListener('click', (e) => {
+                if (e.target === modalOverlay) {
+                    rentForm.style.display = 'none';
+                    modalOverlay.style.display = 'none';
+                }
+            });
+
+        });
+
+        document.getElementById('rent-form').onsubmit = function (event) {
+            event.preventDefault();
+
+            swal({
+                title: "Success!",
+                text: "Form submitted successfully!",
+                icon: "success",
+                button: false,
+                timer: 3000
+            }).then(() => {
+                document.getElementById('rent-form').submit();
+            });
+        };
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const image = document.querySelector('.clickable-image');
+            const text = document.querySelector('.about-text');
+
+            image.addEventListener('click', function () {
+                if (window.innerWidth <= 768) {
+                    text.classList.toggle('show');
+                }
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+
+
+            const arrowContainer = document.querySelector('.arrow-container');
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY < 300) {
+                    arrowContainer.classList.remove('fade-out');
+                    arrowContainer.style.display = 'block';
+                } else {
+                    arrowContainer.classList.add('fade-out');
+                    setTimeout(() => {
+                        arrowContainer.style.display = 'none';
+                    }, 300);
+                }
+            });
+
+            arrowContainer.addEventListener('click', () => {
+                document.querySelector('#about').scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        let lastScrollTop = 0;
+        const navbar = document.querySelector('.navbar');
+
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop) {
+                
+                navbar.classList.add('hidden');
+            } else {
+                 
+                navbar.classList.remove('hidden');
+            }
+            lastScrollTop = scrollTop;
+        });
+
+        const serviceBoxes = document.querySelectorAll('.service-box');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                } else {
+                    entry.target.classList.remove('animate');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        serviceBoxes.forEach(box => {
+            observer.observe(box);
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+    const backToTopButton = document.getElementById('backToTop');
+    const navbar = document.querySelector('.navbar');
+    let lastScrollTop = 0;
+
+    window.addEventListener('scroll', function() {
+            const backToTopButton = document.getElementById('backToTop');
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('show');
+            } else {
+                backToTopButton.classList.remove('show');
+            }
+        });
+
+        document.getElementById('backToTop').addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    });
+        
+    </script>
+</body>
+
+</html>
